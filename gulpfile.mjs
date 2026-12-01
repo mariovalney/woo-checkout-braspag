@@ -1,11 +1,13 @@
-var gulp = require( 'gulp' );
+import gulp from 'gulp';
 
 // Plugins
-var autoprefixer = require( 'gulp-autoprefixer' );
-var cleanCSS     = require( 'gulp-clean-css' );
-var rename       = require( 'gulp-rename' );
-var uglifyEs     = require( 'gulp-uglify-es' ).default;
-var zip          = require( 'gulp-zip' );
+import autoprefixer from 'gulp-autoprefixer';
+import cleanCSS from 'gulp-clean-css';
+import rename from 'gulp-rename';
+import gulpUglifyEs from 'gulp-uglify-es';
+import zip from 'gulp-zip';
+
+const uglifyEs = gulpUglifyEs.default;
 
 // Directories
 var dir_assets = 'modules/*/assets/',
