@@ -89,7 +89,7 @@ var trunk_files = [
 ];
 
 function build() {
-    return gulp.src( trunk_files, { base: './' } )
+    return gulp.src( trunk_files, { base: './', encoding: false } )
         .pipe( zip( 'trunk.zip' ) )
         .pipe( gulp.dest( '.' ) );
 }
